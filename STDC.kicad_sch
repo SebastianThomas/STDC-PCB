@@ -3001,12 +3001,6 @@
 		(uuid "a2b66e83-dec6-4d75-a475-fca894add53d")
 	)
 	(junction
-		(at 92.71 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06f2d2a4-e792-4589-b062-c217cf0a37e5")
-	)
-	(junction
 		(at 35.56 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3017,6 +3011,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ad2f8d7-cea7-4ab3-8d5e-94095b3cefc2")
+	)
+	(junction
+		(at 92.71 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e776a85-eecf-4a1e-86bc-b6a2cc728c0d")
 	)
 	(junction
 		(at 148.59 34.29)
@@ -3049,16 +3049,16 @@
 		(uuid "6505f7dd-af27-40ed-aba5-53a3629fadf1")
 	)
 	(junction
-		(at 102.87 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6f0b9a78-da71-4dcf-b395-565591c500a9")
-	)
-	(junction
 		(at 148.59 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72be0530-cd49-44f8-b5e6-c10cfd11520f")
+	)
+	(junction
+		(at 143.51 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82b0dcf8-da60-4459-bf77-072d39413924")
 	)
 	(junction
 		(at 44.45 34.29)
@@ -3103,12 +3103,6 @@
 		(uuid "b27ff622-688a-4851-875e-8854ff659142")
 	)
 	(junction
-		(at 92.71 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2e9034e-2e7f-4910-83c3-cfadcaf099ed")
-	)
-	(junction
 		(at 86.36 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3119,12 +3113,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8903e47-afce-412c-9744-feca75cccc9b")
-	)
-	(junction
-		(at 143.51 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0089d27-e0bb-4cec-a861-141839aaa7ca")
 	)
 	(junction
 		(at 35.56 34.29)
@@ -3428,16 +3416,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 43.18) (xy 102.87 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2027345f-a945-4101-984a-af318b1f151e")
-	)
-	(wire
-		(pts
 			(xy 63.5 34.29) (xy 72.39 34.29)
 		)
 		(stroke
@@ -3708,6 +3686,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 34.29) (xy 143.51 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ba34a2a-c33b-4a28-86df-e81e80ddd6ac")
+	)
+	(wire
+		(pts
 			(xy 166.37 114.3) (xy 223.52 114.3)
 		)
 		(stroke
@@ -3825,16 +3813,6 @@
 			(type default)
 		)
 		(uuid "5e89b823-f77d-4b7a-88d2-7f5a80458f0c")
-	)
-	(wire
-		(pts
-			(xy 102.87 34.29) (xy 143.51 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60626cec-2b44-463e-bd84-5459cad5f2fb")
 	)
 	(wire
 		(pts
@@ -4548,16 +4526,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 34.29) (xy 92.71 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5466b4b-f312-4ef5-b1fc-a23563c386e1")
-	)
-	(wire
-		(pts
 			(xy 99.06 130.81) (xy 99.06 129.54)
 		)
 		(stroke
@@ -4615,26 +4583,6 @@
 			(type default)
 		)
 		(uuid "edf753a6-b316-4298-bf5c-cc50400c8d18")
-	)
-	(wire
-		(pts
-			(xy 102.87 35.56) (xy 102.87 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6f35bcf-e3b3-4418-86e4-3120e9c311c0")
-	)
-	(wire
-		(pts
-			(xy 102.87 44.45) (xy 92.71 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7391611-64a1-4eec-a5d2-f630d3630b90")
 	)
 	(wire
 		(pts
@@ -5396,7 +5344,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4u7"
 			(at 74.93 40.64 0)
 			(effects
 				(font
@@ -5946,7 +5894,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4u7"
 			(at 95.25 40.64 0)
 			(effects
 				(font
@@ -6015,7 +5963,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "4u7"
 			(at 55.88 40.64 0)
 			(effects
 				(font
@@ -6588,75 +6536,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 102.87 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "950cd801-eb7a-4e56-9070-3afd50eb860d")
-		(property "Reference" "C8"
-			(at 105.41 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 105.41 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 103.8352 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 102.87 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b5be3a6c-9800-42b1-80f0-7fa9dd5513b2")
-		)
-		(pin "2"
-			(uuid "5ec8cc22-3061-46e3-83d7-4c7b5cb5cc19")
-		)
-		(instances
-			(project "STDC"
-				(path "/643c756f-a801-466b-9148-7370ee6a5e00"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 35.56 45.72 0)
 		(unit 1)
@@ -6804,7 +6683,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "4u7"
 			(at 66.04 40.64 0)
 			(effects
 				(font
@@ -6873,7 +6752,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4u7"
 			(at 85.09 40.64 0)
 			(effects
 				(font

@@ -2603,6 +2603,12 @@
 		(uuid "535685d2-a1f8-4039-97a7-f0a763e3483a")
 	)
 	(junction
+		(at 119.38 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56f443e7-6f03-403b-90d1-6a8416781649")
+	)
+	(junction
 		(at 90.17 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2727,12 +2733,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbde7e95-cccd-469d-a609-392bbe5bdbaf")
-	)
-	(junction
-		(at 119.38 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bbe22d56-ba82-4514-9b55-7c7047dce634")
 	)
 	(junction
 		(at 128.27 165.1)
@@ -2872,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 36.83) (xy 36.83 36.83)
+			(xy 38.1 40.64) (xy 36.83 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2902,7 +2902,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 39.37) (xy 116.84 39.37)
+			(xy 114.3 36.83) (xy 119.38 36.83)
 		)
 		(stroke
 			(width 0)
@@ -2962,7 +2962,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 36.83) (xy 119.38 36.83)
+			(xy 114.3 39.37) (xy 119.38 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3042,7 +3042,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 27.94) (xy 116.84 27.94)
+			(xy 67.31 27.94) (xy 119.38 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3122,16 +3122,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 36.83) (xy 85.09 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3022d42b-5939-4311-86ba-4ac08842eb47")
-	)
-	(wire
-		(pts
 			(xy 129.54 105.41) (xy 129.54 106.68)
 		)
 		(stroke
@@ -3142,17 +3132,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 39.37) (xy 86.36 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35738a91-4991-4739-80a0-a88741e6caf9")
-	)
-	(wire
-		(pts
-			(xy 67.31 39.37) (xy 66.04 39.37)
+			(xy 67.31 38.1) (xy 66.04 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3182,7 +3162,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 27.94) (xy 67.31 39.37)
+			(xy 67.31 27.94) (xy 67.31 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3252,7 +3232,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 44.45) (xy 119.38 45.72)
+			(xy 119.38 39.37) (xy 119.38 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3299,16 +3279,6 @@
 			(type default)
 		)
 		(uuid "4b3dc01e-9505-4dec-af74-968d255922d6")
-	)
-	(wire
-		(pts
-			(xy 119.38 36.83) (xy 119.38 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ca42904-e7ac-46ea-88b6-a68c683cfd9a")
 	)
 	(wire
 		(pts
@@ -3362,7 +3332,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 36.83) (xy 69.85 36.83)
+			(xy 66.04 40.64) (xy 69.85 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3682,7 +3652,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 30.48) (xy 39.37 30.48)
+			(xy 36.83 48.26) (xy 40.64 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3702,7 +3672,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 36.83) (xy 36.83 30.48)
+			(xy 36.83 48.26) (xy 36.83 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3912,6 +3882,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 36.83) (xy 85.09 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91210c17-54b8-47b0-9a2d-d14007071976")
+	)
+	(wire
+		(pts
 			(xy 118.11 128.27) (xy 123.19 128.27)
 		)
 		(stroke
@@ -4112,16 +4092,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 36.83) (xy 85.09 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adceb83c-c367-4e70-87e3-904f6c2f9744")
-	)
-	(wire
-		(pts
 			(xy 90.17 63.5) (xy 91.44 63.5)
 		)
 		(stroke
@@ -4142,7 +4112,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 36.83) (xy 69.85 44.45)
+			(xy 69.85 40.64) (xy 69.85 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4169,6 +4139,16 @@
 			(type default)
 		)
 		(uuid "b9daae94-3542-4254-b741-8ea3741f9b2f")
+	)
+	(wire
+		(pts
+			(xy 83.82 39.37) (xy 86.36 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdfb187f-4d38-4370-98fe-9766765167ce")
 	)
 	(wire
 		(pts
@@ -4232,7 +4212,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 36.83) (xy 33.02 39.37)
+			(xy 36.83 34.29) (xy 36.83 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4402,7 +4382,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 39.37) (xy 38.1 39.37)
+			(xy 36.83 38.1) (xy 38.1 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4449,6 +4429,16 @@
 			(type default)
 		)
 		(uuid "e373d003-7bf7-48b5-be4c-c85f97ec6f4d")
+	)
+	(wire
+		(pts
+			(xy 85.09 36.83) (xy 86.36 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3acfd0a-f8e9-4415-96fb-da3e32308eaa")
 	)
 	(wire
 		(pts
@@ -4662,7 +4652,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 27.94) (xy 116.84 39.37)
+			(xy 119.38 27.94) (xy 119.38 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4719,6 +4709,16 @@
 			(type default)
 		)
 		(uuid "fad419bb-9be6-4cdf-9d08-a503a0ded07e")
+	)
+	(wire
+		(pts
+			(xy 119.38 44.45) (xy 119.38 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf92f4f-2d69-47d1-8518-46632c5fed09")
 	)
 	(wire
 		(pts
@@ -4936,7 +4936,7 @@
 	)
 	(global_label "DISPLAY_3V3"
 		(shape input)
-		(at 39.37 30.48 0)
+		(at 40.64 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4946,7 +4946,7 @@
 		)
 		(uuid "3cff4f64-e025-40c3-b31a-ae78597e7b7d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.39 30.48 0)
+			(at 55.66 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6132,7 +6132,8 @@
 	)
 	(symbol
 		(lib_id "TPS22916CNYFPR:TPS22916CNYFPR")
-		(at 38.1 36.83 0)
+		(at 38.1 40.64 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6140,7 +6141,7 @@
 		(dnp no)
 		(uuid "433bbcfe-6229-4bf5-ada7-ddf4a4190043")
 		(property "Reference" "IC1"
-			(at 43.688 33.274 0)
+			(at 43.688 44.196 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6148,7 +6149,7 @@
 			)
 		)
 		(property "Value" "TPS22916CNYFPR"
-			(at 54.864 33.274 0)
+			(at 54.864 44.196 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6156,7 +6157,7 @@
 			)
 		)
 		(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-			(at 62.23 131.75 0)
+			(at 62.23 -54.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6166,7 +6167,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-			(at 62.23 231.75 0)
+			(at 62.23 -154.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6176,7 +6177,7 @@
 			)
 		)
 		(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-			(at 38.1 36.83 0)
+			(at 38.1 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6185,7 +6186,7 @@
 			)
 		)
 		(property "Height" "0.5"
-			(at 62.23 431.75 0)
+			(at 62.23 -354.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6195,7 +6196,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS22916CNYFPR"
-			(at 62.23 531.75 0)
+			(at 62.23 -454.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6205,7 +6206,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-			(at 62.23 631.75 0)
+			(at 62.23 -554.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6215,7 +6216,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 62.23 731.75 0)
+			(at 62.23 -654.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6225,7 +6226,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-			(at 62.23 831.75 0)
+			(at 62.23 -754.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6326,7 +6327,8 @@
 	)
 	(symbol
 		(lib_id "TPS22916CNYFPR:TPS22916CNYFPR")
-		(at 86.36 36.83 0)
+		(at 86.36 39.37 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6334,7 +6336,7 @@
 		(dnp no)
 		(uuid "52876178-d8ea-43c3-b1a4-f0e8fd107555")
 		(property "Reference" "IC2"
-			(at 91.948 33.274 0)
+			(at 91.948 42.926 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6342,7 +6344,7 @@
 			)
 		)
 		(property "Value" "TPS22916CNYFPR"
-			(at 103.124 33.274 0)
+			(at 103.124 42.926 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6350,7 +6352,7 @@
 			)
 		)
 		(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-			(at 110.49 131.75 0)
+			(at 110.49 -55.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6360,7 +6362,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-			(at 110.49 231.75 0)
+			(at 110.49 -155.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6370,7 +6372,7 @@
 			)
 		)
 		(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-			(at 86.36 36.83 0)
+			(at 86.36 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6379,7 +6381,7 @@
 			)
 		)
 		(property "Height" "0.5"
-			(at 110.49 431.75 0)
+			(at 110.49 -355.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6389,7 +6391,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS22916CNYFPR"
-			(at 110.49 531.75 0)
+			(at 110.49 -455.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6399,7 +6401,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-			(at 110.49 631.75 0)
+			(at 110.49 -555.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6409,7 +6411,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 110.49 731.75 0)
+			(at 110.49 -655.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6419,7 +6421,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-			(at 110.49 831.75 0)
+			(at 110.49 -755.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8168,7 +8170,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 33.02 36.83 0)
+		(at 36.83 34.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8176,7 +8178,7 @@
 		(dnp no)
 		(uuid "ef199ddf-507e-4bcf-86c3-1afedf42e6a9")
 		(property "Reference" "#PWR021"
-			(at 33.02 40.64 0)
+			(at 36.83 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8185,7 +8187,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 33.02 33.274 0)
+			(at 36.83 30.734 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8193,7 +8195,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 36.83 0)
+			(at 36.83 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8202,7 +8204,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 36.83 0)
+			(at 36.83 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8211,7 +8213,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 33.02 36.83 0)
+			(at 36.83 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)

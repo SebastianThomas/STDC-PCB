@@ -1771,7 +1771,7 @@
 	)
 	(text "Bluetooth PWR (ON/OFF)"
 		(exclude_from_sim no)
-		(at 115.062 20.574 0)
+		(at 113.538 19.304 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1911,7 +1911,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 34.29) (xy 130.81 34.29)
+			(xy 132.08 29.21) (xy 129.54 29.21)
 		)
 		(stroke
 			(width 0)
@@ -1921,23 +1921,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 31.75) (xy 101.6 25.4)
+			(xy 100.33 38.1) (xy 100.33 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0350a305-94d0-457a-85a2-90ddcc14b6fa")
-	)
-	(wire
-		(pts
-			(xy 102.87 31.75) (xy 101.6 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03efe058-ce4c-4cec-927e-0a2c36865c3c")
 	)
 	(wire
 		(pts
@@ -2211,7 +2201,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 22.86) (xy 132.08 34.29)
+			(xy 132.08 21.59) (xy 132.08 29.21)
 		)
 		(stroke
 			(width 0)
@@ -2231,7 +2221,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 25.4) (xy 104.14 25.4)
+			(xy 100.33 38.1) (xy 104.14 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2321,7 +2311,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 31.75) (xy 97.79 34.29)
+			(xy 100.33 29.21) (xy 100.33 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2391,7 +2381,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 34.29) (xy 102.87 34.29)
+			(xy 100.33 29.21) (xy 101.6 29.21)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +2401,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 31.75) (xy 134.62 39.37)
+			(xy 132.08 31.75) (xy 132.08 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2431,7 +2421,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 22.86) (xy 132.08 22.86)
+			(xy 95.25 21.59) (xy 132.08 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2528,6 +2518,16 @@
 			(type default)
 		)
 		(uuid "b4a73a19-93ea-4d07-8203-bdfab2cc4c41")
+	)
+	(wire
+		(pts
+			(xy 100.33 31.75) (xy 101.6 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b502a2fd-f2c7-4d7d-9682-e725a57557c1")
 	)
 	(wire
 		(pts
@@ -2631,7 +2631,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 31.75) (xy 134.62 31.75)
+			(xy 129.54 31.75) (xy 132.08 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2833,7 +2833,7 @@
 	)
 	(global_label "BLUETOOTH_3V3"
 		(shape input)
-		(at 104.14 25.4 0)
+		(at 104.14 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2843,7 +2843,7 @@
 		)
 		(uuid "5bc6ecc2-f39c-4c56-8f88-89a622f6d3d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.3047 25.4 0)
+			(at 122.3047 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2877,7 +2877,7 @@
 	)
 	(hierarchical_label "BLUETOOTH_EN"
 		(shape input)
-		(at 95.25 22.86 180)
+		(at 95.25 21.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3033,7 +3033,8 @@
 	)
 	(symbol
 		(lib_id "TPS22916CNYFPR:TPS22916CNYFPR")
-		(at 102.87 31.75 0)
+		(at 101.6 31.75 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3041,7 +3042,7 @@
 		(dnp no)
 		(uuid "218fd9d0-962d-48d3-8710-664322b923dd")
 		(property "Reference" "IC7"
-			(at 108.458 28.194 0)
+			(at 107.188 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3049,7 +3050,7 @@
 			)
 		)
 		(property "Value" "TPS22916CNYFPR"
-			(at 119.634 28.194 0)
+			(at 118.364 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3057,7 +3058,7 @@
 			)
 		)
 		(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-			(at 127 126.67 0)
+			(at 125.73 -63.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3067,7 +3068,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-			(at 127 226.67 0)
+			(at 125.73 -163.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3077,7 +3078,7 @@
 			)
 		)
 		(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-			(at 102.87 31.75 0)
+			(at 101.6 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3086,7 +3087,7 @@
 			)
 		)
 		(property "Height" "0.5"
-			(at 127 426.67 0)
+			(at 125.73 -363.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3096,7 +3097,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS22916CNYFPR"
-			(at 127 526.67 0)
+			(at 125.73 -463.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3106,7 +3107,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-			(at 127 626.67 0)
+			(at 125.73 -563.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3116,7 +3117,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 127 726.67 0)
+			(at 125.73 -663.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3126,7 +3127,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-			(at 127 826.67 0)
+			(at 125.73 -763.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4035,7 +4036,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 134.62 39.37 0)
+		(at 132.08 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4043,7 +4044,7 @@
 		(dnp no)
 		(uuid "8795cf10-5916-4576-97c0-6111300995fe")
 		(property "Reference" "#PWR049"
-			(at 134.62 45.72 0)
+			(at 132.08 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4052,7 +4053,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 42.926 0)
+			(at 132.08 39.116 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4060,7 +4061,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 39.37 0)
+			(at 132.08 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4069,7 +4070,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 39.37 0)
+			(at 132.08 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4078,7 +4079,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 39.37 0)
+			(at 132.08 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4372,7 +4373,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 97.79 31.75 0)
+		(at 100.33 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4380,7 +4381,7 @@
 		(dnp no)
 		(uuid "c79cb294-80ef-4d42-80f7-e841d440c46f")
 		(property "Reference" "#PWR048"
-			(at 97.79 35.56 0)
+			(at 100.33 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4389,7 +4390,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 97.79 28.194 0)
+			(at 100.33 24.384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4397,7 +4398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 31.75 0)
+			(at 100.33 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4406,7 +4407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 31.75 0)
+			(at 100.33 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4415,7 +4416,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 97.79 31.75 0)
+			(at 100.33 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
