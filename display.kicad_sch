@@ -150,6 +150,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -1200,6 +1350,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Management:TPS22917DBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -6.35 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS22917DBV"
+				(at 2.54 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+				(at 1.27 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "high-side power distribution switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TPS22917DBV_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS22917DBV_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "CT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "ON"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "QOD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "R1200N001A-TR-FE:R1200N001A-TR-FE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1424,246 +1764,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RB522ES-30T15R:RB522ES-30T15R"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at 12.7 8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "RB522ES-30T15R"
-				(at 12.7 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "RB522ES30"
-				(at 12.7 -93.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/diode/schottky_barrier/rb522es-30-e.pdf"
-				(at 12.7 -193.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Schottky Diodes & Rectifiers SBD 30V Vrm 100mA Id SMD0603"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "0"
-				(at 12.7 -393.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "755-RB522ES-30T15R"
-				(at 12.7 -493.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RB522ES-30T15R?qs=HXFqYaX1Q2wPynfBb3ALiw%3D%3D"
-				(at 12.7 -593.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "ROHM Semiconductor"
-				(at 12.7 -693.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "RB522ES-30T15R"
-				(at 12.7 -793.65 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "RB522ES-30T15R_1_1"
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.604 -1.524) (xy 6.604 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 8.636 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 12.7 2.54) (xy 12.7 -2.54) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 6.604 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.636 1.524) (xy 8.636 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 0) (xy 15.24 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Regulator_Linear:MCP1700x-250xxTT"
 			(pin_names
 				(offset 0.254)
@@ -1794,194 +1894,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "TPS22916CNYFPR:TPS22916CNYFPR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "IC"
-				(at 24.13 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "TPS22916CNYFPR"
-				(at 24.13 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-				(at 24.13 -94.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-				(at 24.13 -194.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "0.5"
-				(at 24.13 -394.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "595-TPS22916CNYFPR"
-				(at 24.13 -494.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-				(at 24.13 -594.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "Texas Instruments"
-				(at 24.13 -694.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-				(at 24.13 -794.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "TPS22916CNYFPR_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 22.86 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_out line
-					(at 0 0 0)
-					(length 5.08)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 27.94 0 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 27.94 -2.54 180)
-					(length 5.08)
-					(name "ON"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2442,6 +2354,16 @@
 		)
 		(uuid "59b07fd9-af0e-4037-95cb-7c398be07996")
 	)
+	(text "Display"
+		(exclude_from_sim no)
+		(at 152.908 18.542 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "5f503e4f-0202-479e-886f-26ef6bedcb60")
+	)
 	(text "Display Connector"
 		(exclude_from_sim no)
 		(at 46.736 91.44 0)
@@ -2549,12 +2471,6 @@
 		(uuid "3c0811b3-8102-498b-9e12-9ecc65c61ec7")
 	)
 	(junction
-		(at 67.31 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c8c831e-52c0-43e1-bf79-d363a46582f0")
-	)
-	(junction
 		(at 105.41 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2601,12 +2517,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "535685d2-a1f8-4039-97a7-f0a763e3483a")
-	)
-	(junction
-		(at 119.38 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "56f443e7-6f03-403b-90d1-6a8416781649")
 	)
 	(junction
 		(at 90.17 77.47)
@@ -2830,6 +2740,24 @@
 		(color 0 0 0 0)
 		(uuid "fd6311c7-35b0-47ac-8d61-7bcaf1fd6114")
 	)
+	(junction
+		(at 40.64 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "714ba5e0-5fd1-4392-a835-fad70e4ecf68")
+	)
+	(junction
+		(at 88.9 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c60523c-a45e-4b79-9f8e-e4c57a2c9079")
+	)
+	(junction
+		(at 33.02 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40fece8a-d1f0-46ba-b3c0-2b7e1bc9b707")
+	)
 	(no_connect
 		(at 143.51 92.71)
 		(uuid "256fed48-b312-40b7-9539-fdc8a1e4079c")
@@ -2850,15 +2778,13 @@
 		(at 168.91 173.99)
 		(uuid "9098efc0-bbd1-4374-9527-6e353197b0d7")
 	)
-	(wire
-		(pts
-			(xy 69.85 44.45) (xy 119.38 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "042c49d7-3d16-46fd-929e-31cc30141373")
+	(no_connect
+		(at 64.77 38.1)
+		(uuid "7a11886a-1d79-4161-acf7-1b6e5585f77c")
+	)
+	(no_connect
+		(at 113.03 38.1)
+		(uuid "30b692b0-590a-41ce-9fcc-121aa737456b")
 	)
 	(wire
 		(pts
@@ -2869,16 +2795,6 @@
 			(type default)
 		)
 		(uuid "0431ade5-bc28-498e-af11-14ac0c628a70")
-	)
-	(wire
-		(pts
-			(xy 38.1 40.64) (xy 36.83 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f1b062-198e-4ae5-8fa6-3bad1374da80")
 	)
 	(wire
 		(pts
@@ -2899,16 +2815,6 @@
 			(type default)
 		)
 		(uuid "0b8d9900-f76e-49fa-a0e3-4e257c23fb80")
-	)
-	(wire
-		(pts
-			(xy 114.3 36.83) (xy 119.38 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bcefe86-f1ea-4b1e-8701-50842984fb7f")
 	)
 	(wire
 		(pts
@@ -2959,16 +2865,6 @@
 			(type default)
 		)
 		(uuid "14b914dd-7a2f-4807-8ef4-1f1c240cd853")
-	)
-	(wire
-		(pts
-			(xy 114.3 39.37) (xy 119.38 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18eae1bf-a176-498b-b028-40be84780a27")
 	)
 	(wire
 		(pts
@@ -3039,16 +2935,6 @@
 			(type default)
 		)
 		(uuid "1ddfca25-a8a3-46c4-94ff-dd1371468195")
-	)
-	(wire
-		(pts
-			(xy 67.31 27.94) (xy 119.38 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f1b385-8d4e-4621-b62c-aa690f350390")
 	)
 	(wire
 		(pts
@@ -3132,16 +3018,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 38.1) (xy 66.04 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36ee0298-6b45-42f9-84e8-bc840ea94eec")
-	)
-	(wire
-		(pts
 			(xy 227.33 30.48) (xy 227.33 48.26)
 		)
 		(stroke
@@ -3159,16 +3035,6 @@
 			(type default)
 		)
 		(uuid "398968c6-9adc-4a65-9adf-e6195fc9d089")
-	)
-	(wire
-		(pts
-			(xy 67.31 27.94) (xy 67.31 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ad6606c-d6ad-40dd-aa66-a92d7fd141fc")
 	)
 	(wire
 		(pts
@@ -3229,16 +3095,6 @@
 			(type default)
 		)
 		(uuid "4149c016-eada-47af-a157-92c205ca0865")
-	)
-	(wire
-		(pts
-			(xy 119.38 39.37) (xy 119.38 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43600156-3797-458c-b1d2-3a8da0397cc2")
 	)
 	(wire
 		(pts
@@ -3329,16 +3185,6 @@
 			(type default)
 		)
 		(uuid "56ee1032-6aba-41f2-8095-793e93754fc9")
-	)
-	(wire
-		(pts
-			(xy 66.04 40.64) (xy 69.85 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56f04966-809d-4e6d-a0db-49935a079d2e")
 	)
 	(wire
 		(pts
@@ -3532,16 +3378,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 30.48) (xy 87.63 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f77e8cd-4d66-41fc-8519-5709b0219127")
-	)
-	(wire
-		(pts
 			(xy 69.85 63.5) (xy 90.17 63.5)
 		)
 		(stroke
@@ -3652,16 +3488,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 48.26) (xy 40.64 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c79e919-fcc3-41e3-8332-775a53d4fe9e")
-	)
-	(wire
-		(pts
 			(xy 128.27 140.97) (xy 128.27 151.13)
 		)
 		(stroke
@@ -3669,16 +3495,6 @@
 			(type default)
 		)
 		(uuid "7e1e2c77-e780-41e4-b5f4-603d8841579b")
-	)
-	(wire
-		(pts
-			(xy 36.83 48.26) (xy 36.83 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e63a750-108d-4f14-9919-26f6c019f73d")
 	)
 	(wire
 		(pts
@@ -3879,16 +3695,6 @@
 			(type default)
 		)
 		(uuid "90893f7f-b704-42f7-b610-101abc285311")
-	)
-	(wire
-		(pts
-			(xy 85.09 36.83) (xy 85.09 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91210c17-54b8-47b0-9a2d-d14007071976")
 	)
 	(wire
 		(pts
@@ -4112,16 +3918,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 40.64) (xy 69.85 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1154b39-4abd-4aa0-ad12-e73d20451285")
-	)
-	(wire
-		(pts
 			(xy 128.27 151.13) (xy 143.51 151.13)
 		)
 		(stroke
@@ -4139,16 +3935,6 @@
 			(type default)
 		)
 		(uuid "b9daae94-3542-4254-b741-8ea3741f9b2f")
-	)
-	(wire
-		(pts
-			(xy 83.82 39.37) (xy 86.36 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdfb187f-4d38-4370-98fe-9766765167ce")
 	)
 	(wire
 		(pts
@@ -4209,16 +3995,6 @@
 			(type default)
 		)
 		(uuid "c62cfad3-b9c7-4323-9b6b-98b77856b3b7")
-	)
-	(wire
-		(pts
-			(xy 36.83 34.29) (xy 36.83 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c845660b-e7f5-4990-9e20-70f15fb1daf1")
 	)
 	(wire
 		(pts
@@ -4382,16 +4158,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 38.1) (xy 38.1 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "deea5b58-0e14-4448-aa0d-0d978fbb07be")
-	)
-	(wire
-		(pts
 			(xy 129.54 110.49) (xy 129.54 113.03)
 		)
 		(stroke
@@ -4429,16 +4195,6 @@
 			(type default)
 		)
 		(uuid "e373d003-7bf7-48b5-be4c-c85f97ec6f4d")
-	)
-	(wire
-		(pts
-			(xy 85.09 36.83) (xy 86.36 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3acfd0a-f8e9-4415-96fb-da3e32308eaa")
 	)
 	(wire
 		(pts
@@ -4519,16 +4275,6 @@
 			(type default)
 		)
 		(uuid "e78a95ce-d1dd-435a-a945-2b7dd144bcdf")
-	)
-	(wire
-		(pts
-			(xy 30.48 27.94) (xy 67.31 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7dfbebe-34ff-4cca-98ee-482f152224e9")
 	)
 	(wire
 		(pts
@@ -4652,16 +4398,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 27.94) (xy 119.38 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f487b9e9-0d2a-4a45-b072-9afc6d83c30a")
-	)
-	(wire
-		(pts
 			(xy 128.27 125.73) (xy 128.27 138.43)
 		)
 		(stroke
@@ -4709,16 +4445,6 @@
 			(type default)
 		)
 		(uuid "fad419bb-9be6-4cdf-9d08-a503a0ded07e")
-	)
-	(wire
-		(pts
-			(xy 119.38 44.45) (xy 119.38 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "faf92f4f-2d69-47d1-8518-46632c5fed09")
 	)
 	(wire
 		(pts
@@ -4779,6 +4505,236 @@
 			(type default)
 		)
 		(uuid "fdd38b86-245a-4803-af78-9b3df5f646d3")
+	)
+	(wire
+		(pts
+			(xy 36.83 35.56) (xy 40.64 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c553a283-24c1-4fb4-830f-373f062397db")
+	)
+	(wire
+		(pts
+			(xy 40.64 35.56) (xy 44.45 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03e5a1c2-f285-4367-ada7-5a18adff4791")
+	)
+	(wire
+		(pts
+			(xy 44.45 38.1) (xy 43.18 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0babd658-cebd-44e3-822f-22191b5da363")
+	)
+	(wire
+		(pts
+			(xy 43.18 38.1) (xy 43.18 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93dd605e-b78d-4fa7-8401-e90d586fcf8e")
+	)
+	(wire
+		(pts
+			(xy 43.18 43.18) (xy 40.64 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "323b13a5-3c72-49cd-9db3-b77fed47f73b")
+	)
+	(wire
+		(pts
+			(xy 44.45 40.64) (xy 44.45 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfbd4b07-3986-426e-b01f-e20a62bfe7a8")
+	)
+	(wire
+		(pts
+			(xy 44.45 46.99) (xy 33.02 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "202c77a4-4cbc-441c-ae8c-9923071b4d57")
+	)
+	(wire
+		(pts
+			(xy 33.02 46.99) (xy 33.02 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4530fe1e-5622-40ad-b56b-b43b8c2c5150")
+	)
+	(wire
+		(pts
+			(xy 85.09 35.56) (xy 88.9 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32fae895-91cb-4c82-8ca9-c471988fef31")
+	)
+	(wire
+		(pts
+			(xy 88.9 35.56) (xy 92.71 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e3b4118-7455-4ba2-8ace-e14db4091189")
+	)
+	(wire
+		(pts
+			(xy 92.71 38.1) (xy 91.44 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6095c646-c655-40cb-bcd6-e555fa5c0de2")
+	)
+	(wire
+		(pts
+			(xy 91.44 38.1) (xy 91.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dff0ef5-76bb-47d1-aede-410299d25298")
+	)
+	(wire
+		(pts
+			(xy 91.44 43.18) (xy 88.9 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f86a7f8-af1a-4d99-85ad-a43e56f49d37")
+	)
+	(wire
+		(pts
+			(xy 92.71 40.64) (xy 92.71 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574396a2-bed7-41f4-aa1f-a8674e8dc5e9")
+	)
+	(wire
+		(pts
+			(xy 92.71 46.99) (xy 81.28 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee45c5d-8e64-4613-8b83-5c1b144a51c8")
+	)
+	(wire
+		(pts
+			(xy 81.28 46.99) (xy 81.28 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e36e1e9-2e4b-4905-ad7e-e0c98f5aa89d")
+	)
+	(wire
+		(pts
+			(xy 36.83 34.29) (xy 36.83 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d270da-b85f-4742-9e41-da6448761025")
+	)
+	(wire
+		(pts
+			(xy 30.48 27.94) (xy 33.02 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e715a5cd-59cc-4f16-a37f-8e7c37de1d27")
+	)
+	(wire
+		(pts
+			(xy 33.02 27.94) (xy 81.28 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049b0a95-bb01-4e2a-b084-9ff37ec57d53")
+	)
+	(wire
+		(pts
+			(xy 63.5 105.41) (xy 67.31 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f84f36f-a9e5-44a6-a128-4a3ad2323b91")
+	)
+	(wire
+		(pts
+			(xy 74.93 105.41) (xy 78.74 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b161815c-13e2-4c56-8a99-7744c58db822")
+	)
+	(wire
+		(pts
+			(xy 85.09 105.41) (xy 88.9 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dc435a7-b0bb-4c18-aedb-8628831e8dc7")
+	)
+	(wire
+		(pts
+			(xy 96.52 105.41) (xy 100.33 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb583f9-0d86-4943-8d44-97ced3be9a9c")
 	)
 	(label "17V_VFB"
 		(at 261.62 44.45 90)
@@ -4912,50 +4868,6 @@
 			)
 		)
 	)
-	(global_label "DISPLAY_BATT_PWR"
-		(shape input)
-		(at 87.63 30.48 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "30ddcbaf-3fc5-46d1-9b4b-9817605da4e6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.3952 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "DISPLAY_3V3"
-		(shape input)
-		(at 40.64 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3cff4f64-e025-40c3-b31a-ae78597e7b7d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.66 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "DISPLAY_VCI"
 		(shape input)
 		(at 49.53 110.49 180)
@@ -5022,28 +4934,6 @@
 			)
 		)
 	)
-	(global_label "SYS_PWR"
-		(shape input)
-		(at 83.82 39.37 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c1a6b590-8541-4dd6-b2d5-6400b98249eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.3682 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "DISPLAY_VCC"
 		(shape input)
 		(at 223.52 48.26 180)
@@ -5084,6 +4974,72 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SYS_PWR"
+		(shape input)
+		(at 85.09 35.56 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "426f20c6-fc55-45d8-b6bf-8f15f237c094")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DISPLAY_3V3"
+		(shape input)
+		(at 64.77 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6103b568-d0f9-4593-87b2-fe74441f0a3c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DISPLAY_BATT_PWR"
+		(shape input)
+		(at 113.03 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e1806084-fd97-4a45-903a-c979a247fcfd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.03 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -5427,125 +5383,6 @@
 		)
 	)
 	(symbol
-		(lib_id "RB522ES-30T15R:RB522ES-30T15R")
-		(at 82.55 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "20089bc2-f844-4b40-baa6-7f88fdd6a4da")
-		(property "Reference" "D5"
-			(at 92.71 99.822 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB522ES-30T15R"
-			(at 92.71 101.854 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RB522ES-30T15R:RB522ES30"
-			(at 95.25 199.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/diode/schottky_barrier/rb522es-30-e.pdf"
-			(at 95.25 299.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky Diodes & Rectifiers SBD 30V Vrm 100mA Id SMD0603"
-			(at 82.55 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0"
-			(at 95.25 499.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "755-RB522ES-30T15R"
-			(at 95.25 599.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RB522ES-30T15R?qs=HXFqYaX1Q2wPynfBb3ALiw%3D%3D"
-			(at 95.25 699.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "ROHM Semiconductor"
-			(at 95.25 799.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RB522ES-30T15R"
-			(at 95.25 899.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e475b65c-bcd0-427d-9cbb-147ddd95deb3")
-		)
-		(pin "1"
-			(uuid "66681601-1a4a-4302-9022-a6efa9db103f")
-		)
-		(instances
-			(project ""
-				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 128.27 185.42 0)
 		(unit 1)
@@ -5739,125 +5576,6 @@
 			(project ""
 				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RB522ES-30T15R:RB522ES-30T15R")
-		(at 60.96 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3375bb0e-9b4c-4ebd-b9ad-37fad1211ce5")
-		(property "Reference" "D4"
-			(at 71.12 99.822 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB522ES-30T15R"
-			(at 71.12 101.854 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RB522ES-30T15R:RB522ES30"
-			(at 73.66 199.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/diode/schottky_barrier/rb522es-30-e.pdf"
-			(at 73.66 299.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky Diodes & Rectifiers SBD 30V Vrm 100mA Id SMD0603"
-			(at 60.96 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0"
-			(at 73.66 499.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "755-RB522ES-30T15R"
-			(at 73.66 599.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RB522ES-30T15R?qs=HXFqYaX1Q2wPynfBb3ALiw%3D%3D"
-			(at 73.66 699.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "ROHM Semiconductor"
-			(at 73.66 799.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RB522ES-30T15R"
-			(at 73.66 899.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4b09c9da-ae69-4202-80ee-f5c926c58af1")
-		)
-		(pin "1"
-			(uuid "7b0808f7-b27d-45e2-b697-2c1e1458e053")
-		)
-		(instances
-			(project "STDC"
-				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
-					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -6131,132 +5849,6 @@
 		)
 	)
 	(symbol
-		(lib_id "TPS22916CNYFPR:TPS22916CNYFPR")
-		(at 38.1 40.64 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "433bbcfe-6229-4bf5-ada7-ddf4a4190043")
-		(property "Reference" "IC1"
-			(at 43.688 44.196 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS22916CNYFPR"
-			(at 54.864 44.196 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-			(at 62.23 -54.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-			(at 62.23 -154.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-			(at 38.1 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.5"
-			(at 62.23 -354.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "595-TPS22916CNYFPR"
-			(at 62.23 -454.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-			(at 62.23 -554.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 62.23 -654.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-			(at 62.23 -754.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "A1"
-			(uuid "2f190ab0-2354-44a4-a7ad-f5765704371d")
-		)
-		(pin "A2"
-			(uuid "ad300a3c-35cc-40f3-b6a0-14ea9f73c4d6")
-		)
-		(pin "B1"
-			(uuid "04caede1-92c9-42a2-ba93-080124b7cce6")
-		)
-		(pin "B2"
-			(uuid "d27d4516-4fd0-406d-bbd5-8700d7d0d933")
-		)
-		(instances
-			(project ""
-				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
-					(reference "IC1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 49.53 69.85 0)
 		(unit 1)
@@ -6320,132 +5912,6 @@
 			(project "STDC"
 				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
 					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TPS22916CNYFPR:TPS22916CNYFPR")
-		(at 86.36 39.37 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "52876178-d8ea-43c3-b1a4-f0e8fd107555")
-		(property "Reference" "IC2"
-			(at 91.948 42.926 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS22916CNYFPR"
-			(at 103.124 42.926 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TPS22916CNYFPR:BGA4C40P2X2_78X78X50"
-			(at 110.49 -55.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22916"
-			(at 110.49 -155.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "TPS22916 5.5-V, 2-A Ultra-Low Leakage Load Switch"
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.5"
-			(at 110.49 -355.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "595-TPS22916CNYFPR"
-			(at 110.49 -455.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS22916CNYFPR?qs=1mbolxNpo8fckcJJ07ZkSQ%3D%3D"
-			(at 110.49 -555.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 110.49 -655.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPS22916CNYFPR"
-			(at 110.49 -755.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "A1"
-			(uuid "4b0956b0-548d-4843-bb6d-33955c99acad")
-		)
-		(pin "A2"
-			(uuid "15c72912-ab13-4f1b-98a2-72defc173fc6")
-		)
-		(pin "B1"
-			(uuid "22157170-e253-4800-b05f-73a3c6df95f5")
-		)
-		(pin "B2"
-			(uuid "5d5f73e3-049a-4311-9aa9-30710e6824d7")
-		)
-		(instances
-			(project "STDC"
-				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
-					(reference "IC2")
 					(unit 1)
 				)
 			)
@@ -7277,7 +6743,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 45.72 0)
+		(at 102.87 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7285,7 +6751,7 @@
 		(dnp no)
 		(uuid "89b2d464-ec19-47ea-97ac-cfc0d0c86935")
 		(property "Reference" "#PWR022"
-			(at 119.38 52.07 0)
+			(at 102.87 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7294,7 +6760,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 49.53 0)
+			(at 102.87 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7302,7 +6768,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 45.72 0)
+			(at 102.87 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7311,7 +6777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 45.72 0)
+			(at 102.87 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7320,7 +6786,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 45.72 0)
+			(at 102.87 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8295,6 +7761,501 @@
 			(project ""
 				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
 					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "69fba8c2-2d39-44a9-b732-d0611cc64253")
+		(property "Reference" "#PWR064"
+			(at 54.61 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.61 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "468ad420-5518-4ff1-8358-aeabeffbf534")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Management:TPS22917DBV")
+		(at 54.61 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cafc03ca-abc5-43ec-a727-72282d80e2f0")
+		(property "Reference" "IC1"
+			(at 48.26 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22917DBV"
+			(at 58.42 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 54.61 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at 54.61 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+			(at 54.61 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a38fd02-7547-4bd0-8ef7-a486dabc5adf")
+		)
+		(pin "4"
+			(uuid "3e43aecb-8a1b-4dec-a4b2-5fc62ab20f00")
+		)
+		(pin "3"
+			(uuid "ff6b876f-5f20-44de-b255-8dd0c905df31")
+		)
+		(pin "2"
+			(uuid "6ac25218-067b-43ee-aadc-c63a52057e47")
+		)
+		(pin "6"
+			(uuid "21c459e9-f7d4-4b47-ab79-d2fd819fe267")
+		)
+		(pin "5"
+			(uuid "c520f27c-1cdd-420e-bfac-d1d152d43029")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "IC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 40.64 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "68a4cb48-b3c2-4617-a754-6283c6b21bbc")
+		(property "Reference" "C63"
+			(at 38.1 37.338 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1n"
+			(at 38.1 41.656 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 40.64 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 40.64 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5587b764-390c-4f66-8e2e-72c6036ad40f")
+		)
+		(pin "2"
+			(uuid "fc5a400c-50aa-4361-af80-d304b9663704")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Management:TPS22917DBV")
+		(at 102.87 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66b5689b-ff61-474c-8c7c-6d54f27dc1a2")
+		(property "Reference" "IC2"
+			(at 96.52 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22917DBV"
+			(at 106.68 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 102.87 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at 102.87 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+			(at 102.87 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0fffad00-57b5-4d35-9846-b109dc03b45d")
+		)
+		(pin "4"
+			(uuid "f9e1ad2d-0690-41cb-af2c-0b9fb755834f")
+		)
+		(pin "3"
+			(uuid "95296d32-0fae-4349-8683-49f14b8cfd6c")
+		)
+		(pin "2"
+			(uuid "4b735aee-d9c9-4464-84f2-466ed5134c94")
+		)
+		(pin "6"
+			(uuid "2473ce59-165a-498f-9ad0-c6a6e572b040")
+		)
+		(pin "5"
+			(uuid "9b895508-c98a-49fd-a399-a237bc116b71")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "IC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 88.9 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e599ed13-b29f-44bd-a33a-4594a256eb90")
+		(property "Reference" "C64"
+			(at 86.36 37.338 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1n"
+			(at 86.36 41.656 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 88.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 88.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 88.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30eaa60d-7cf0-408b-aba2-f4b2570478eb")
+		)
+		(pin "2"
+			(uuid "035a99a7-d603-4b3d-8407-a37e3886a216")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 71.12 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1dea8127-36f7-4a04-9a3b-9de5b16f1a52")
+		(property "Reference" "D4"
+			(at 71.12 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54T1G"
+			(at 71.12 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 71.12 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BAT54T1-D.PDF"
+			(at 71.12 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 71.12 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a7fcc6d0-d589-4628-85a9-c627f150ecb0")
+		)
+		(pin "2"
+			(uuid "a9d8ede9-0d47-432b-b0bf-00f7d4f3e78d")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 92.71 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3eaa8fd1-8d76-4813-9d2f-54b9d782fa31")
+		(property "Reference" "D5"
+			(at 92.71 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54T1G"
+			(at 92.71 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 92.71 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BAT54T1-D.PDF"
+			(at 92.71 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 92.71 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "953b2ab3-084f-4e77-900c-57a75694a9f7")
+		)
+		(pin "2"
+			(uuid "972c0851-4cc7-4bf8-b206-c89650dbf056")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/603cffac-84d5-485b-bf95-e3987997ef84"
+					(reference "D5")
 					(unit 1)
 				)
 			)

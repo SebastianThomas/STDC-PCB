@@ -1441,6 +1441,16 @@
 		)
 		(uuid 69071b29-0daa-4bf2-9e45-1a54d3b5db83)
 	)
+	(text "Pressure Sensor"
+		(exclude_from_sim no)
+		(at 151.638 18.542 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "86f0d289-c8ee-4573-b1f5-77cba462f79c")
+	)
 	(junction
 		(at 149.86 69.85)
 		(diameter 0)
@@ -1584,6 +1594,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff0902ed-61c7-4163-b08b-08d0bb12e51f")
+	)
+	(junction
+		(at 43.18 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "436dda2f-51c6-421b-b8a4-1846986c5cf7")
 	)
 	(no_connect
 		(at 194.31 82.55)
@@ -1818,16 +1834,6 @@
 			(type default)
 		)
 		(uuid "482c7807-cb58-44f9-b5e0-0e24d073e185")
-	)
-	(wire
-		(pts
-			(xy 35.56 60.96) (xy 88.9 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d020fd1-1966-4677-a0c7-c2b5a62cbe64")
 	)
 	(wire
 		(pts
@@ -2408,6 +2414,36 @@
 			(type default)
 		)
 		(uuid "ff744894-51d1-4171-aa85-d7899f3b2952")
+	)
+	(wire
+		(pts
+			(xy 35.56 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "096d955d-e472-4755-8048-4c3ba412e8a0")
+	)
+	(wire
+		(pts
+			(xy 43.18 60.96) (xy 88.9 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0708fef-4ee0-4014-8e52-3bef2544b2cb")
+	)
+	(wire
+		(pts
+			(xy 43.18 60.96) (xy 43.18 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a28f4ca6-b505-4bd3-8d0b-77e5d13caab0")
 	)
 	(label "Pressure_EN_3V3"
 		(at 105.41 60.96 0)
@@ -3586,7 +3622,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCA9306"
+		(property "Value" "PCA9306DCT"
 			(at 82.042 97.028 0)
 			(effects
 				(font
@@ -3595,7 +3631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:X2SON-8_1.4x1mm_P0.35mm"
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 69.85 76.2 0)
 			(effects
 				(font
@@ -4058,6 +4094,140 @@
 			(project ""
 				(path "/643c756f-a801-466b-9148-7370ee6a5e00/6d95f2ec-8262-4bee-9f8d-5095f2202482"
 					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 43.18 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c97faf6-d3e7-4e91-9ab6-0d5fce2acb6e")
+		(property "Reference" "R43"
+			(at 45.212 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 45.212 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 43.18 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 43.18 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "80ad094d-bb5f-42a0-a4ef-5a207ba478cb")
+		)
+		(pin "2"
+			(uuid "3e482bdc-e924-4275-a29e-939243f9b07e")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/6d95f2ec-8262-4bee-9f8d-5095f2202482"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "02317ab4-4f41-445a-90ec-6117c5f3750c")
+		(property "Reference" "#PWR066"
+			(at 43.18 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "089ff2e7-393b-4452-9383-affa84b379dd")
+		)
+		(instances
+			(project "STDC"
+				(path "/643c756f-a801-466b-9148-7370ee6a5e00/6d95f2ec-8262-4bee-9f8d-5095f2202482"
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
